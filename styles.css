@@ -520,14 +520,14 @@ em { color: var(--orange); font-family: Georgia, serif; font-weight: 400; }
 .robot-route-down-last{left:calc(82% - 408px);top:calc(82% - 271px);height:308px;border-left:2px dashed;transform-origin:bottom;transform:scaleY(0)}
 .robot-route-turn-four{position:absolute;left:calc(82% - 278px);top:calc(82% - 105px);width:58px;height:58px;overflow:visible;z-index:1;clip-path:inset(0 100% 100% 0)}
 .robot-route-turn-four path{fill:none;stroke:rgba(21,32,28,.34);stroke-width:2;stroke-dasharray:3 6}
-.project-card.visible .robot-route-up{animation:robot-route-up 16.03s linear 1 forwards}
-.project-card.visible .robot-route-right{animation:robot-route-right 16.03s linear 1 forwards}
-.project-card.visible .robot-route-down{animation:robot-route-down 16.03s linear 1 forwards}
-.project-card.visible .robot-route-left{animation:robot-route-left 16.03s linear 1 forwards}
-.project-card.visible .robot-route-up-last{animation:robot-route-up-last 16.03s linear 1 forwards}
-.project-card.visible .robot-route-left-last{animation:robot-route-left-last 16.03s linear 1 forwards}
-.project-card.visible .robot-route-down-last{animation:robot-route-down-last 16.03s linear 1 forwards}
-.project-card.visible .robot-route-turn-four{animation:robot-route-turn-four 16.03s linear 1 forwards}
+.project-card.visible .robot-route-up{animation:robot-route-up 16.03s linear infinite}
+.project-card.visible .robot-route-right{animation:robot-route-right 16.03s linear infinite}
+.project-card.visible .robot-route-down{animation:robot-route-down 16.03s linear infinite}
+.project-card.visible .robot-route-left{animation:robot-route-left 16.03s linear infinite}
+.project-card.visible .robot-route-up-last{animation:robot-route-up-last 16.03s linear infinite}
+.project-card.visible .robot-route-left-last{animation:robot-route-left-last 16.03s linear infinite}
+.project-card.visible .robot-route-down-last{animation:robot-route-down-last 16.03s linear infinite}
+.project-card.visible .robot-route-turn-four{animation:robot-route-turn-four 16.03s linear infinite}
 .robot-target{position:absolute;width:34px;height:22px;transform:translate(-50%,-50%);border:2px solid var(--ink);border-radius:2px;background:var(--orange);box-shadow:4px 4px 0 rgba(21,32,28,.14);z-index:2}
 .robot-target::after{position:absolute;left:50%;top:-16px;transform:translateX(-50%);font-family:"DM Mono";font-size:7px;letter-spacing:.1em;color:var(--ink);white-space:nowrap}
 .target-one{left:50%;top:calc(10% + 11px)}.target-one::after{content:"TARGET 01"}
@@ -540,7 +540,7 @@ em { color: var(--orange); font-family: Georgia, serif; font-weight: 400; }
 .target-red-two{left:calc(82% - 418px);top:calc(82% - 271px);background:#e9584b}.target-red-two::after{content:"RED TARGET 02";left:calc(100% + 28px);top:50%;transform:translateY(-50%)}
 .target-green{left:calc(82% - 408px);top:calc(82% + 37px);width:64px;height:72px;background:#70c77a}.target-green::after{content:"GREEN TARGET";left:calc(100% + 28px);top:50%;transform:translateY(-50%)}
 .topdown-robot{position:absolute;left:50%;top:86%;width:76px;height:88px;transform:translate(-50%,-50%) scale(.75);z-index:3;opacity:1}
-.project-card.visible .topdown-robot{animation:robot-course 16.03s linear 1 forwards}
+.project-card.visible .topdown-robot{animation:robot-course 16.03s linear infinite}
 .robot-chassis{position:absolute;inset:0;border:2px solid var(--ink);border-radius:12px;background:linear-gradient(90deg,#a8d34e 0%,#c9ff55 28%,#c9ff55 72%,#a8d34e 100%);box-shadow:5px 6px 0 rgba(21,32,28,.16);z-index:2}
 .robot-sensors{position:absolute;top:7px;left:50%;transform:translateX(-50%);display:flex;gap:12px}
 .robot-sensors i{width:12px;height:12px;border:2px solid var(--ink);border-radius:50%;background:#e8f4f4;box-shadow:inset 0 0 0 2px #8aa8a6}
