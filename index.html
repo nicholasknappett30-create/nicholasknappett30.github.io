@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio of Nicholas Knappett, mechanical engineering student and builder." />
+    <title>Nicholas Knappett — Engineering Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span>NK</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+          <span class="sr-only">Toggle menu</span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a class="nav-contact" href="mailto:nicholasknappett30@gmail.com">Get in touch <span>↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-copy">
+          <p class="hero-name reveal">Nicholas Knappett</p>
+          <p class="eyebrow reveal">Mechanical Engineering Student · London, ON</p>
+          <h1 class="reveal">I build systems<br />that <em>move</em> people.</h1>
+          <p class="hero-intro reveal">
+            I combine mechanical thinking, hands-on fabrication, and code to turn practical ideas into working products.
+          </p>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+            <a class="text-link" href="Nicholas-Knappett-Resume.pdf" target="_blank" rel="noopener">View résumé <span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-label="Engineering profile illustration">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="art-core">
+            <span class="axis axis-x">X</span>
+            <span class="axis axis-y">Y</span>
+            <div class="gear gear-one"><span></span></div>
+            <div class="gear gear-two"><span></span></div>
+            <div class="crosshair"></div>
+          </div>
+          <div class="art-label label-top"><span>01</span> Design</div>
+          <div class="art-label label-bottom"><span>02</span> Build</div>
+        </div>
+
+        <div class="hero-index" aria-hidden="true">
+          <span>01</span>
+          <div></div>
+          <span>2026</span>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Skills">
+        <div class="ticker-track">
+          <div class="ticker-group">
+            <span>CAD MODELLING</span><b>+</b>
+            <span>ARDUINO</span><b>+</b>
+            <span>3D PRINTING</span><b>+</b>
+            <span>ROBOTICS</span><b>+</b>
+            <span>C++</span><b>+</b>
+            <span>PYTHON</span><b>+</b>
+            <span>WEB DEVELOPMENT</span><b>+</b>
+          </div>
+          <div class="ticker-group" aria-hidden="true">
+            <span>CAD MODELLING</span><b>+</b>
+            <span>ARDUINO</span><b>+</b>
+            <span>3D PRINTING</span><b>+</b>
+            <span>ROBOTICS</span><b>+</b>
+            <span>C++</span><b>+</b>
+            <span>PYTHON</span><b>+</b>
+            <span>WEB DEVELOPMENT</span><b>+</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section" id="work">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Selected projects / 2024—2026</p>
+          <h2>Built to solve,<br />designed to <em>work.</em></h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card reveal">
+            <div class="project-number">01</div>
+            <div class="project-visual basketball" aria-label="Interactive basketball arcade mini-game">
+              <div class="arcade-clock">
+                <span>Shot clock</span>
+                <strong id="shot-clock">10.0</strong>
+              </div>
+              <div class="arcade-score">
+                <span>Score</span>
+                <strong id="basketball-score">0</strong>
+              </div>
+              <div class="backboard">
+                <span class="square-target"></span>
+              </div>
+              <div class="hoop-rim" id="hoop-rim" aria-label="Basket hoop"></div>
+              <div class="basketball-ball" id="basketball-ball" role="button" tabindex="0" aria-label="Drag the basketball through the hoop"></div>
+              <button class="play-button" id="play-button" type="button"><span aria-hidden="true">▶</span> Play</button>
+              <div class="game-result" id="game-result" aria-live="polite"></div>
+              <button class="retry-button" id="retry-button" type="button" disabled>Play again <span>↻</span></button>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Hardware + Software</p>
+              <h3>Basketball Arcade Game &amp; Live Score Tracker</h3>
+              <p>An interactive arcade system combining IR break-beam sensors and audio feedback with a custom Electron desktop application.</p>
+              <div class="tags"><span>Arduino</span><span>Electron</span><span>VS Code</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">02</div>
+            <div class="project-visual haulflow" aria-hidden="true">
+              <div class="route route-one"></div>
+              <div class="route route-two"></div>
+              <div class="map-pin pin-one"></div>
+              <div class="map-pin pin-two"></div>
+              <span class="haul-route-label">ROUTE 09 · PICKUPS AHEAD</span>
+              <div class="haul-pickup pickup-gas"><i></i><span>FUEL</span></div>
+              <div class="haul-pickup pickup-money"><i>$</i><span>PAY</span></div>
+              <div class="haul-road"><span></span></div>
+              <div class="truck">
+                <div class="rest-message" aria-hidden="true">Stop and take a rest</div>
+                <span class="trailer">
+                  <span class="cargo-grid">
+                    <b class="cargo-green"></b><b class="cargo-orange"></b><b class="cargo-orange"></b><b class="cargo-blue"></b><b class="cargo-blue"></b>
+                    <b class="cargo-green"></b><b class="cargo-orange"></b><b class="cargo-blue"></b><b class="cargo-blue"></b><b class="cargo-blue"></b>
+                  </span>
+                  <i>HAULFLOW</i>
+                </span>
+                <span class="cab">
+                  <i class="windshield"></i>
+                  <b class="grille"></b>
+                  <b class="headlight"></b>
+                </span>
+                <span class="front-bumper"></span>
+                <i class="wheel wheel-trailer-one"></i>
+                <i class="wheel wheel-trailer-two"></i>
+                <i class="wheel wheel-cab"></i>
+              </div>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Product Design + UX</p>
+              <h3>HaulFlow — Truck Driver Workflow Platform</h3>
+              <p>A purpose-built website prototype designed to simplify routing resources and everyday operations for commercial drivers.</p>
+              <div class="tags"><span>UI Prototyping</span><span>Website Vibe Coding</span><span>Interactive Design</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">03</div>
+            <div class="project-visual robot" aria-hidden="true">
+              <div class="robot-floor"></div>
+              <div class="robot-route robot-route-up"></div>
+              <div class="robot-route robot-route-right"></div>
+              <div class="robot-route robot-route-down"></div>
+              <div class="robot-route robot-route-left"></div>
+              <div class="robot-route robot-route-up-last"></div>
+              <svg class="robot-route-turn-four" viewBox="0 0 58 58" aria-hidden="true">
+                <path d="M58 58 C26 58 0 32 0 0"></path>
+              </svg>
+              <div class="robot-route robot-route-left-last"></div>
+              <div class="robot-route robot-route-down-last"></div>
+              <div class="robot-target target-one"></div>
+              <div class="robot-target target-two"></div>
+              <div class="robot-target target-three"></div>
+              <div class="robot-target target-four"></div>
+              <div class="robot-target target-red"></div>
+              <div class="robot-target target-red-two"></div>
+              <div class="robot-target target-green"></div>
+              <div class="topdown-robot">
+                <i class="robot-wheel robot-wheel-left wheel-front"></i>
+                <i class="robot-wheel robot-wheel-right wheel-front"></i>
+                <i class="robot-wheel robot-wheel-left wheel-rear"></i>
+                <i class="robot-wheel robot-wheel-right wheel-rear"></i>
+                <div class="robot-chassis">
+                  <div class="robot-sensors"><i></i><i></i></div>
+                  <div class="robot-board"><span></span><span></span><span></span><span></span></div>
+                  <i class="robot-led"></i>
+                </div>
+              </div>
+              <span class="robot-status">AUTONOMOUS NAVIGATION</span>
+            </div>
+            <div class="project-info">
+              <p class="project-type">Robotics + Navigation</p>
+              <h3>Obstacle Navigation Robot</h3>
+              <p>An autonomous robot engineered to detect proximity and colour, then navigate around obstacles using sensor-driven decisions.</p>
+              <div class="tags"><span>Robotics</span><span>C++</span><span>Arduino</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="about-heading reveal">
+          <p class="eyebrow">About me</p>
+          <h2>Curious by nature.<br />Practical by <em>design.</em></h2>
+        </div>
+        <div class="about-content reveal">
+          <p class="about-lead">I’m an engineering student who learns best by building.</p>
+          <p>From leading a VEX Robotics team to leading student council, Newspaper, and Varsity athletics, I've developed a straightforward approach: understand the problem, make a plan, and stay accountable to the details.</p>
+          <div class="facts">
+            <div><strong>2026</strong><span>Western University</span></div>
+            <div><strong>Mechanical</strong><span>Intended engineering specialization</span></div>
+            <div><strong>Top 1%</strong><span>Valedictorian, Class of 2026</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section" id="experience">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Responsibility<br />under <em>pressure.</em></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2026</div>
+            <div class="timeline-main">
+              <h3>Ironworker Labourer</h3>
+              <p>CMK Ironworks · London, ON</p>
+            </div>
+            <p class="timeline-detail">Worked on a six-person reinforcing crew, coordinating with trades and maintaining safety and quality under tight inspection deadlines.</p>
+          </article>
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2025—26</div>
+            <div class="timeline-main">
+              <h3>Physics Tutor</h3>
+              <p>Tottenham, ON</p>
+            </div>
+            <p class="timeline-detail">Tutored foundational math and physics concepts, creating step-by-step explanations and practical review strategies.</p>
+          </article>
+          <article class="timeline-row reveal">
+            <div class="timeline-date">2024</div>
+            <div class="timeline-main">
+              <h3>Landscaping Worker</h3>
+              <p>Alliston, ON</p>
+            </div>
+            <p class="timeline-detail">Maintained residential and commercial properties through physically demanding, detail-focused outdoor work.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="leadership">
+        <div class="leadership-inner section reveal">
+          <p class="eyebrow">Leadership</p>
+          <div class="leadership-grid">
+            <article><span>01</span><h3>VEX Robotics</h3><p>Team Leader</p></article>
+            <article><span>02</span><h3>Student Council</h3><p>School President</p></article>
+            <article><span>03</span><h3>Varsity Athletics</h3><p>Cross Country + Swim Captain</p></article>
+            <article><span>04</span><h3>Newspaper</h3><p>Writer + Editor</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Have a problem?<br />Let’s <em>build</em> a solution.</h2>
+        </div>
+        <div class="contact-links reveal">
+          <a href="mailto:nicholasknappett30@gmail.com">
+            <span>Email</span>
+            <strong>nicholasknappett30@gmail.com</strong>
+            <b>↗</b>
+          </a>
+          <a href="tel:+12893953138">
+            <span>Phone</span>
+            <strong>289-395-3138</strong>
+            <b>↗</b>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#top"><span>NK</span></a>
+      <p>© 2026 Nicholas Knappett</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
